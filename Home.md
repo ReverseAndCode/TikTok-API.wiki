@@ -17,4 +17,3 @@ Twitter: https://twitter.com/ReverseAndCode
 
 Instagram: https://www.instagram.com/ReverseAndCode/
 
-Discord: ReverseAndCode#4782
